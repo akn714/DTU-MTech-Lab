@@ -1,15 +1,15 @@
 ### Imp topics for ASNS (End Sem):
 - Rsa
-- Des
-- Idea
-- Sha
-- Hash mac
+- [x] Des
+- [x] Idea
+- [x] Sha
+- [x] Hash mac
 - Ip sec
 - Authentication header
 - Handshaking 
-- 2 des
-- 3 des
-- Block cipher mode
+- [x] 2 des
+- [x] 3 des
+- [x] Block cipher mode
 
 ### Topics From "William Stalings" Book
 - Ch 1 full

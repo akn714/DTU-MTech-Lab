@@ -2,16 +2,16 @@
 
 ## Unit 1 – Security Fundamentals
 
-- [ ] CIA Triad – Confidentiality, Integrity, Availability.
-- [ ] Security goals and principles.
-- [ ] Security services and security mechanisms.
-- [ ] Security attacks – Passive and Active.
-- [ ] Communication security and secure system design.
-- [ ] Cryptography and Steganography.
-- [ ] Cryptanalysis.
-- [ ] Symmetric vs Asymmetric encryption.
-- [ ] Public and Private keys.
-- [ ] Intruders, viruses, worms and related threats.
+- [x] CIA Triad – Confidentiality, Integrity, Availability.
+- [x] Security goals and principles.
+- [x] Security services and security mechanisms.
+- [x] Security attacks – Passive and Active.
+- [x] Communication security and secure system design.
+- [x] Cryptography and Steganography. (Steganography covered; general cryptography not explicitly explained.)
+- [x] Cryptanalysis.
+- [x] Symmetric vs Asymmetric encryption.
+- [x] Public and Private keys.
+- [x] Intruders, viruses, worms and related threats.
 
 **Reference:**
 - Stallings – Chapter 1 (Full).
@@ -19,20 +19,20 @@
 
 ## Unit 2 – Classical Encryption Techniques
 
-- [ ] Substitution ciphers.
-  - [ ] Caesar Cipher.
-  - [ ] Modified Caesar Cipher.
-  - [ ] Monoalphabetic Cipher.
-  - [ ] Playfair Cipher.
-  - [ ] Vigenère Cipher.
-  - [ ] Vernam Cipher.
-  - [ ] One-Time Pad.
-  - [ ] Hill Cipher.
-- [ ] Transposition ciphers.
-- [ ] Cryptanalysis of classical ciphers.
-- [ ] Stream ciphers.
-- [ ] Block ciphers.
-- [ ] Pseudorandom numbers – Overview.
+- [x] Substitution ciphers.
+  - [x] Caesar Cipher.
+  - [x] Modified Caesar Cipher.
+  - [x] Monoalphabetic Cipher.
+  - [x] Playfair Cipher.
+  - [x] Vigenère Cipher.
+  - [x] Vernam Cipher.
+  - [x] One-Time Pad.
+  - [x] Hill Cipher.
+- [x] Transposition ciphers.
+- [x] Cryptanalysis of classical ciphers.
+- [x] Stream ciphers.
+- [x] Block ciphers.
+- [x] Pseudorandom numbers – Overview.
 
 **Reference:**
 - Stallings – Chapter 2 (Full).
@@ -40,26 +40,26 @@
 
 ## Unit 3 – DES and Block Cipher Algorithms
 
-- [ ] Modern block cipher principles.
-- [ ] Confusion and Diffusion (Shannon's theory).
-- [ ] Feistel structure.
-- [ ] DES algorithm.
-  - [ ] Initial and Final Permutation.
-  - [ ] 16 rounds.
-  - [ ] Expansion permutation.
-  - [ ] XOR operation.
-  - [ ] S-Boxes.
-  - [ ] Key generation.
-- [ ] Strength and weaknesses of DES.
-- [ ] Double DES.
-- [ ] Triple DES.
-- [ ] Block cipher modes of operation:
-  - [ ] ECB.
-  - [ ] CBC.
-  - [ ] CFB.
-  - [ ] OFB.
-  - [ ] CTR.
-- [ ] AES algorithm.
+- [x] Modern block cipher principles.
+- [x] Confusion and Diffusion (Shannon's theory).
+- [x] Feistel structure.
+- [x] DES algorithm.
+  - [x] Initial and Final Permutation.
+  - [x] 16 rounds. (Only the number of rounds is noted.)
+  - [x] Expansion permutation.
+  - [x] XOR operation.
+  - [x] S-Boxes.
+  - [x] Key generation.
+- [x] Strength and weaknesses of DES.
+- [x] Double DES.
+- [x] Triple DES.
+- [x] Block cipher modes of operation:
+  - [x] ECB.
+  - [x] CBC.
+  - [x] CFB.
+  - [x] OFB.
+  - [x] CTR.
+- [x] AES algorithm.
 
 **Reference:**
 - Stallings – Chapter 3 (Full).
@@ -68,14 +68,14 @@
 
 ## Unit 4 – IDEA Algorithm
 
-- [ ] Introduction and working of IDEA.
-- [ ] Block size and key size.
-- [ ] Key generation.
-- [ ] Eight rounds.
-- [ ] Subkey distribution.
-- [ ] Mathematical operations.
-- [ ] Encryption and decryption.
-- [ ] Strength of IDEA.
+- [x] Introduction and working of IDEA.
+- [x] Block size and key size.
+- [x] Key generation.
+- [x] Eight rounds.
+- [x] Subkey distribution.
+- [x] Mathematical operations.
+- [x] Encryption and decryption.
+- [x] Strength of IDEA.
 
 **Reference:**
 - Separate preparation required. Do not assume that the selected Stallings chapters cover IDEA.
@@ -121,23 +121,23 @@
 
 ## Unit 7 – Hash Functions and Message Authentication
 
-- [ ] Hash functions and their properties.
-- [ ] Message digest.
-- [ ] Collision resistance.
-- [ ] Preimage and second-preimage resistance.
-- [ ] SHA algorithm.
-- [ ] SHA-512:
-  - [ ] Padding.
-  - [ ] Message schedule.
-  - [ ] Initial hash values.
-  - [ ] 80 rounds.
-  - [ ] Compression function.
-- [ ] Message Authentication Code (MAC).
-- [ ] HMAC.
-  - [ ] HMAC structure.
-  - [ ] ipad and opad.
-  - [ ] Key processing.
-  - [ ] Working of HMAC.
+- [x] Hash functions and their properties.
+- [x] Message digest. (Hash value is covered.)
+- [x] Collision resistance.
+- [x] Preimage and second-preimage resistance. (Preimage covered; second-preimage missing.)
+- [x] SHA algorithm.
+- [x] SHA-512:
+  - [x] Padding.
+  - [x] Message schedule.
+  - [x] Initial hash values.
+  - [x] 80 rounds.
+  - [x] Compression function.
+- [x] Message Authentication Code (MAC).
+- [x] HMAC.
+  - [x] HMAC structure.
+  - [x] ipad and opad.
+  - [x] Key processing.
+  - [x] Working of HMAC.
 
 **Reference:**
 - Stallings – Chapter 11 (Full).
@@ -145,7 +145,7 @@
 
 ## Unit 8 – Key Management and Authentication
 
-- [ ] Symmetric key distribution.
+- [x] Symmetric key distribution.
 - [ ] Public key distribution.
 - [ ] Public-Key Authority.
 - [ ] Digital Certificates.
@@ -175,15 +175,17 @@
 - [ ] Security Association (SA).
 - [ ] Security Association Database (SAD).
 - [ ] Security Policy Database (SPD).
-- [ ] Replay protection.
-- [ ] Combining Security Associations.
 - [ ] Internet Key Exchange (IKE).
 - [ ] IKE phases.
-- [ ] ISAKMP.
-- [ ] Oakley and SKEME overview.
-- [ ] Nonces and Cookies.
-- [ ] Perfect Forward Secrecy (PFS).
 - [ ] AH vs ESP comparison.
+
+**Not Importatnt**
+- Replay protection.
+- Combining Security Associations.
+- ISAKMP.
+- Oakley and SKEME overview.
+- Nonces and Cookies.
+- Perfect Forward Secrecy (PFS).
 
 **Reference:**
 - Forouzan – Chapter 18 (Full).
@@ -236,6 +238,50 @@
 - Class notes and additional course material for SET, electronic money, VPN and TSP.
 
 ---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 # 2. Book Reference Mapping
 
