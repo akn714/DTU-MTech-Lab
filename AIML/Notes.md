@@ -1,3 +1,19 @@
+## End Sem (IMP)
+Just sharing some important points for exam preparation:
+
+*Units 4 & 5:*
+- Prepare short notes and theoretical questions.
+-  differentiation-based questions 
+-Why, What, How questions may also be asked.
+
+*Important numericals/topics:*
+- Game Tree, Min-Max, Alpha-Beta Pruning
+- Neural Network, Backpropagation
+- Decision Tree
+- Midsem Syllabus
+
+Also, the mid term syllabus (Unit 1 and 2) needs be covered as it is.
+
 ### Batch Gradient vs Stochastic Gradient Descent
 | Point | Batch Gradient Descent | Stochastic Gradient Descent |
 |---|---|---|
