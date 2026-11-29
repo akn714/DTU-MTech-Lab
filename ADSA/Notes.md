@@ -13,3 +13,6 @@
 # Graphs
 - An **Articulation Point** of a graph is a vertex whoes removal disconnects the graph.
 - A **Bridge** in a graph is an edge whoes removal disconnects the graph.
+
+### Red-Black Tree
+- Video Explination: [YT](https://www.youtube.com/shorts/nSgSjXGvj8Q)

@@ -3,11 +3,11 @@
 ## PART A: PDF Study Order (15 PDFs, in this sequence)
 
 - [x] 1. `Unit_1_Basics_algorithm.pdf` (foundation for everything else)
-- [ ] 2. `master_theorem.pdf` (practice for solving recurrences)
-- [ ] 3. `Unit_2_divide-and-conquer_Approach.pdf`
-- [ ] 4. `Binary_and_binomial_heaps.pdf`
-- [ ] 5. `2_Linear_Time_Sorting.pdf`
-- [ ] 6. `6_Red_Black_Tree.pdf`
+- [x] 2. `master_theorem.pdf` (practice for solving recurrences)
+- [x] 3. `Unit_2_divide-and-conquer_Approach.pdf`
+- [x] 4. `Binary_and_binomial_heaps.pdf`
+- [x] 5. `2_Linear_Time_Sorting.pdf`
+- [x] 6. `6_Red_Black_Tree.pdf`
 - [ ] 7. `Graph_ALgo_BFS_DFS.pdf`
 - [ ] 8. `Cut_vertices__Cut_Edges.pdf` (needs DFS from the previous PDF)
 - [ ] 9. `Greedy_algorithms.pdf`
