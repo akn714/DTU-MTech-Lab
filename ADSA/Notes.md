@@ -1,13 +1,13 @@
-![function comparision](function_comparision.png)
+![function comparision](imgs/function_comparision.png)
 
-![recurrance relation solution using substitution](recurrance_relation_solution_using_substitution.png)
+![recurrance relation solution using substitution](imgs/recurrance_relation_solution_using_substitution.png)
 
-![recurrance relation solution using tree](recurrance_relation_solution_using_tree.png)
+![recurrance relation solution using tree](imgs/recurrance_relation_solution_using_tree.png)
 
-![recurrance relation solution using masters theorem](recurrance_relation_solution_using_masters_theorem.png)
+![recurrance relation solution using masters theorem](imgs/recurrance_relation_solution_using_masters_theorem.png)
 
-![Masters Theorem](masters_theorem.png)
-![Masters Theorem](masters_theorem2.png)
+![Masters Theorem](imgs/masters_theorem.png)
+![Masters Theorem](imgs/masters_theorem2.png)
 
 
 # Graphs
