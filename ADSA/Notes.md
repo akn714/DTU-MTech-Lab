@@ -16,3 +16,14 @@
 
 ### Red-Black Tree
 - Video Explination: [YT](https://www.youtube.com/shorts/nSgSjXGvj8Q)
+
+### Huffman Coding
+![huffman_coding1](imgs/huffman_coding1.png)
+![huffman_coding2](imgs/huffman_coding2.png)
+
+
+### 0/1 Knapsack Problem
+- Video Explination: [YT](https://www.youtube.com/watch?v=l87GSVN_J_M)
+
+### Rod Cutting Problem
+- Video Explination: [YT](https://www.youtube.com/watch?v=x7ynLUgTYOk)

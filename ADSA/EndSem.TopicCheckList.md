@@ -8,15 +8,15 @@
 - [x] 4. `Binary_and_binomial_heaps.pdf`
 - [x] 5. `2_Linear_Time_Sorting.pdf`
 - [x] 6. `6_Red_Black_Tree.pdf`
-- [ ] 7. `Graph_ALgo_BFS_DFS.pdf`
-- [ ] 8. `Cut_vertices__Cut_Edges.pdf` (needs DFS from the previous PDF)
-- [ ] 9. `Greedy_algorithms.pdf`
-- [ ] 10. `MST2.pdf` (needs greedy and heaps)
-- [ ] 11. `Shortest_path_complete.pdf` (Dijkstra uses greedy and a priority queue)
-- [ ] 12. `DP_PPT.pdf` (DP intro, Matrix Chain, LCS, Floyd-Warshall)
-- [ ] 13. `DP_Rod_cutting_final.pdf`
-- [ ] 14. `0_1_Knapsack_final.pdf`
-- [ ] 15. `Backtracking_final.pdf`
+- [x] 7. `Graph_ALgo_BFS_DFS.pdf`
+- [x] 8. `Cut_vertices__Cut_Edges.pdf` (needs DFS from the previous PDF)
+- [x] 9. `Greedy_algorithms.pdf`
+- [x] 10. `MST2.pdf` (needs greedy and heaps)
+- [x] 11. `Shortest_path_complete.pdf` (Dijkstra uses greedy and a priority queue)
+- [x] 12. `DP_PPT.pdf` (DP intro, Matrix Chain, LCS, Floyd-Warshall)
+- [x] 13. `DP_Rod_cutting_final.pdf`
+- [x] 14. `0_1_Knapsack_final.pdf`
+- [x] 15. `Backtracking_final.pdf`
 
 ---
 
