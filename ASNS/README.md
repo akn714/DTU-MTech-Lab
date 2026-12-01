@@ -4,8 +4,8 @@
 - [x] Idea
 - [x] Sha
 - [x] Hash mac
-- Ip sec
-- Authentication header
+- [x] Ip sec
+- [x] Authentication header
 - Handshaking 
 - [x] 2 des
 - [x] 3 des

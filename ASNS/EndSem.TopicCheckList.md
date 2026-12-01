@@ -82,19 +82,19 @@
 
 ## Unit 5 – Number Theory and RSA
 
-- [ ] Euclidean algorithm.
-- [ ] GCD and coprime numbers.
-- [ ] Modular arithmetic.
-- [ ] Prime numbers.
-- [ ] Euler's Totient Function.
-- [ ] Modular multiplicative inverse.
-- [ ] Public-key cryptography principles.
-- [ ] RSA algorithm.
-  - [ ] Key generation.
-  - [ ] Public and private keys.
-  - [ ] Encryption.
-  - [ ] Decryption.
-  - [ ] Numerical problems.
+- [x] Euclidean algorithm.
+- [x] GCD and coprime numbers.
+- [x] Modular arithmetic.
+- [x] Prime numbers.
+- [x] Euler's Totient Function.
+- [x] Modular multiplicative inverse.
+- [x] Public-key cryptography principles.
+- [x] RSA algorithm.
+  - [x] Key generation.
+  - [x] Public and private keys.
+  - [x] Encryption.
+  - [x] Decryption.
+  - [x] Numerical problems.
 
 **Reference:**
 - Stallings – Chapter 4 (Euclidean algorithm).
@@ -103,17 +103,17 @@
 
 ## Unit 6 – Diffie-Hellman and Digital Signatures
 
-- [ ] Diffie-Hellman Key Exchange.
-- [ ] Primitive roots.
-- [ ] Public values.
-- [ ] Shared secret key generation.
-- [ ] Man-in-the-Middle attack.
-- [ ] Digital signatures.
-- [ ] Authentication.
-- [ ] Integrity.
-- [ ] Non-repudiation.
-- [ ] RSA Digital Signature.
-- [ ] DSS (Digital Signature Standard).
+- [x] Diffie-Hellman Key Exchange.
+- [x] Primitive roots.
+- [x] Public values.
+- [x] Shared secret key generation.
+- [x] Man-in-the-Middle attack.
+- [x] Digital signatures.
+- [x] Authentication.
+- [x] Integrity.
+- [x] Non-repudiation.
+- [x] RSA Digital Signature.
+- [xs] DSS (Digital Signature Standard).
 
 **Reference:**
 - Stallings – Chapter 10 (Full).
@@ -146,19 +146,19 @@
 ## Unit 8 – Key Management and Authentication
 
 - [x] Symmetric key distribution.
-- [ ] Public key distribution.
-- [ ] Public-Key Authority.
-- [ ] Digital Certificates.
-- [ ] X.509 Certificates.
-- [ ] Certificate Authority (CA).
-- [ ] Certificate Revocation.
-- [ ] User authentication.
-- [ ] Kerberos:
-  - [ ] Authentication Server (AS).
-  - [ ] Ticket Granting Server (TGS).
-  - [ ] Ticket Granting Ticket (TGT).
-  - [ ] Service Ticket.
-  - [ ] Kerberos message exchange.
+- [x] Public key distribution.
+- [x] Public-Key Authority.
+- [x] Digital Certificates.
+- [x] X.509 Certificates.
+- [x] Certificate Authority (CA).
+- [x] Certificate Revocation.
+- [x] User authentication.
+- [x] Kerberos:
+  - [x] Authentication Server (AS).
+  - [x] Ticket Granting Server (TGS).
+  - [x] Ticket Granting Ticket (TGT).
+  - [x] Service Ticket.
+  - [x] Kerberos message exchange.
 
 **Reference:**
 - Stallings – Chapter 14 (Sections 14.1–14.4).
@@ -166,18 +166,18 @@
 
 ## Unit 9 – IP Security (IPSec)
 
-- [ ] Introduction to IP Security.
-- [ ] IPSec architecture.
-- [ ] Transport Mode.
-- [ ] Tunnel Mode.
-- [ ] Authentication Header (AH).
-- [ ] Encapsulating Security Payload (ESP).
-- [ ] Security Association (SA).
-- [ ] Security Association Database (SAD).
-- [ ] Security Policy Database (SPD).
-- [ ] Internet Key Exchange (IKE).
-- [ ] IKE phases.
-- [ ] AH vs ESP comparison.
+- [x] Introduction to IP Security.
+- [x] IPSec architecture.
+- [x] Transport Mode.
+- [x] Tunnel Mode.
+- [x] Authentication Header (AH).
+- [x] Encapsulating Security Payload (ESP).
+- [x] Security Association (SA).
+- [x] Security Association Database (SAD).
+- [x] Security Policy Database (SPD).
+- [x] Internet Key Exchange (IKE).
+- [x] IKE phases.
+- [x] AH vs ESP comparison.
 
 **Not Importatnt**
 - Replay protection.
@@ -193,21 +193,21 @@
 
 ## Unit 10 – SSL, TLS and Web Security
 
-- [ ] Web security requirements.
-- [ ] SSL architecture.
-- [ ] SSL Record Protocol.
-- [ ] SSL Handshake Protocol.
-- [ ] Change Cipher Spec Protocol.
-- [ ] Alert Protocol.
-- [ ] SSL session and connection.
-- [ ] TLS architecture and working.
-- [ ] SSL vs TLS.
-- [ ] Cipher suites.
-- [ ] Client Hello and Server Hello.
-- [ ] Key exchange.
-- [ ] Server and client authentication.
-- [ ] Handshake completion.
-- [ ] SSL/TLS handshake diagram.
+- [x] Web security requirements.
+- [x] SSL architecture.
+- [x] SSL Record Protocol.
+- [x] SSL Handshake Protocol.
+- [x] Change Cipher Spec Protocol.
+- [x] Alert Protocol.
+- [x] SSL session and connection.
+- [x] TLS architecture and working.
+- [x] SSL vs TLS.
+- [x] Cipher suites.
+- [x] Client Hello and Server Hello.
+- [x] Key exchange.
+- [x] Server and client authentication.
+- [x] Handshake completion.
+- [x] SSL/TLS handshake diagram.
 
 **Reference:**
 - Forouzan – Chapter 17:
@@ -217,21 +217,21 @@
 
 ## Unit 11 – Additional Network Security Topics
 
-- [ ] VPN – Architecture, working and diagram.
-- [ ] Firewall design principles.
-- [ ] Types of Firewalls:
-  - [ ] Packet Filtering.
-  - [ ] Stateful Inspection.
-  - [ ] Application-Level Gateway.
-  - [ ] Circuit-Level Gateway.
-- [ ] Intrusion Detection System (IDS).
-- [ ] Trusted Systems.
-- [ ] SET (Secure Electronic Transaction).
-- [ ] Electronic Money.
-- [ ] WAP Security.
-- [ ] Malware, viruses and worms.
-- [ ] TSP (Time-Stamp Protocol).
-- [ ] SSL vs TSP comparison.
+- [x] VPN – Architecture, working and diagram.
+- [x] Firewall design principles.
+- [x] Types of Firewalls:
+  - [x] Packet Filtering.
+  - [x] Stateful Inspection.
+  - [x] Application-Level Gateway.
+  - [x] Circuit-Level Gateway.
+- [x] Intrusion Detection System (IDS).
+- [x] Trusted Systems.
+- [x] SET (Secure Electronic Transaction).
+- [x] Electronic Money.
+- [x] WAP Security.
+- [x] Malware, viruses and worms.
+- [x] TSP (Time-Stamp Protocol).
+- [x] SSL vs TSP comparison.
 
 **Reference:**
 - Stallings – Chapters 17, 20, 21 and 22 (selected topics).
