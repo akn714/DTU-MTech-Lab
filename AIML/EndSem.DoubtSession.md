@@ -19,4 +19,4 @@
     - Post any remaining specific formula or note doubts on the shared Google Sheet; the faculty will reply there before the exam.
 
 #### NN Question Example for End Sem
-![alt text](nn_question_example_for_end_sem.png)
+![alt text](imgs/nn_question_example_for_end_sem.png)

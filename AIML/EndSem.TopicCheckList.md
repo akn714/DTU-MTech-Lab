@@ -248,17 +248,17 @@
 ---
 
 ## PDF STUDY ORDER (exact file names)
-1. [ ] AIML_Notes1.pdf  (Unit 1.1 to 1.4)
-2. [ ] AIML_Notes2.pdf  (Unit 1.5 to 1.6)
-3. [ ] AI_Lec11-notes.pdf  (Unit 1.6 UCS, 1.7 heuristics)
-4. [ ] AI_Lec12-notes.pdf  (Unit 1.7 Greedy, A*)
-5. [ ] Evaluation_of_ML_Models_I.pdf  (Unit 2.4)
-6. [ ] 4__Regression.pdf  (Unit 2.1, 3.1)
-7. [ ] Logistic_Regression_as_NN.pdf  (Unit 3.2)
-8. [ ] 3__Decision_Trees.pdf  (Unit 3.3)
-9. [ ] NN_Set1.pdf  (Unit 3.4, 2.3)
-10. [ ] NN_Set2.pdf  (Unit 3.5)
-11. [ ] Backpropagation_notes.pdf  (Unit 3.5)
-12. [ ] Unit 4 links: Bellman Equation, then Markov Decision Process
+1. [x] AIML_Notes1.pdf  (Unit 1.1 to 1.4)
+2. [x] AIML_Notes2.pdf  (Unit 1.5 to 1.6)
+3. [x] AI_Lec11-notes.pdf  (Unit 1.6 UCS, 1.7 heuristics)
+4. [x] AI_Lec12-notes.pdf  (Unit 1.7 Greedy, A*)
+5. [x] Evaluation_of_ML_Models_I.pdf  (Unit 2.4)
+6. [x] 4__Regression.pdf  (Unit 2.1, 3.1)
+7. [x] Logistic_Regression_as_NN.pdf  (Unit 3.2)
+8. [x] 3__Decision_Trees.pdf  (Unit 3.3)
+9. [x] NN_Set1.pdf  (Unit 3.4, 2.3)
+10. [x] NN_Set2.pdf  (Unit 3.5)
+11. [x] Backpropagation_notes.pdf  (Unit 3.5)
+12. [x] Unit 4 links: Bellman Equation, then Markov Decision Process
 13. [ ] Unit 5 (RL): syllabus plus class notes / textbook
 14. [ ] Final revision: past numericals (NN, Decision Tree, Minimax, Alpha-Beta) and the doubt-session doc
