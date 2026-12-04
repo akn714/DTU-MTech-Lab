@@ -2,13 +2,13 @@
 
 ## PART 1 — WHICH PDF TO STUDY FIRST → LAST
 
-- [ ] 1. Introduction_to_NLP__2__pptx.pdf (start here: definitions, challenges, history, pipeline)
-- [ ] 2. Text_preprocessing_lctr_2_pptx.pdf (the 12 cleaning/normalization steps)
-- [ ] 3. Morphological_Analysis_NLP.pdf (word structure, stemming, lemmatization)
-- [ ] 4. NLP_Day2_NGrams_POS_WordNet_pptx.pdf (n-grams, smoothing, POS tagging, HMM, Viterbi, WordNet intro)
-- [ ] 5. Conditional_Random_Fields__-__Repaired.pdf (builds on POS tagging, HMM and Viterbi from file 4)
-- [ ] 6. WordNet_and_Variants_pptx.pdf (builds on the WordNet intro in file 4; similarity numericals, Lesk, SentiWordNet)
-- [ ] 7. 1_Parsing_and_Semantic_Analysis.pdf (CFG, CKY, PCFG, dependency parsing, logic, lambda calculus)
+- [x] 1. Introduction_to_NLP__2__pptx.pdf (start here: definitions, challenges, history, pipeline)
+- [x] 2. Text_preprocessing_lctr_2_pptx.pdf (the 12 cleaning/normalization steps)
+- [x] 3. Morphological_Analysis_NLP.pdf (word structure, stemming, lemmatization)
+- [x] 4. NLP_Day2_NGrams_POS_WordNet_pptx.pdf (n-grams, smoothing, POS tagging, HMM, Viterbi, WordNet intro)
+- [x] 5. Conditional_Random_Fields__-__Repaired.pdf (builds on POS tagging, HMM and Viterbi from file 4)
+- [x] 6. WordNet_and_Variants_pptx.pdf (builds on the WordNet intro in file 4; similarity numericals, Lesk, SentiWordNet)
+- [x] 7. 1_Parsing_and_Semantic_Analysis.pdf (CFG, CKY, PCFG, dependency parsing, logic, lambda calculus)
 - [ ] 8. 2_Distributional_Semantics_Embeddings_Classification_Sequence_Models.pdf (vectors, word2vec, classifiers, RNN/LSTM, Transformer; the heaviest file)
 - [ ] 9. Evaluation_Matrices.pdf (metrics; do it before file 10 because file 10 uses P/R/F1 and Kappa)
 - [ ] 10. 3_NLP_Applications_and_Ethical_Considerations.pdf (applications, project workflow, bias and fairness)

@@ -1,4 +1,3 @@
-notes = rf"""
 # Conditional Random Fields (CRF) – Sequence Modeling
 
 ## 1. Conditional Random Fields (CRF)
