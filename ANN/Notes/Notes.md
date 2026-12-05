@@ -1,7 +1,7 @@
 ## Small Concepts
 
 ### Biological and Human Neuron
-![biological and human neuron](biological_and_human_neuron.png)
+![biological and human neuron](imgs/biological_and_human_neuron.png)
 
 ### Affine Layer
 In Artificial Neural Networks (ANN), an affine layer (or affine transformation) is a mathematical operation that multiplies an input vector by a weight matrix and adds a bias vector.
@@ -25,7 +25,7 @@ In Artificial Neural Networks (ANN), an affine layer (or affine transformation) 
     - Score of 0.5: An ANN model that guesses randomly (diagonal line). 
     - Score below 0.5: Worse than random guessing.
 
-![ROC and AUC](roc_and_auc.png)
+![ROC and AUC](imgs/roc_and_auc.png)
 
 ### Confusion Matrix
 - '[prediction is correct or wrong] [what is predicted]'
@@ -37,7 +37,7 @@ In Artificial Neural Networks (ANN), an affine layer (or affine transformation) 
         - Prediction = correct (true), Predicted = negative
         - It means it predicted 'Negative' which was corret since the actual output is also negative
 
-![Confusion Matrix](confusion_matrix.png)
+![Confusion Matrix](imgs/confusion_matrix.png)
 
 ### Gradient Decent, Loss function and Cost function
 - Loss function: calculates error for a single datapoint
@@ -68,10 +68,10 @@ y = actual label (0 or 1)
 - It is also known as **Linguistic loss**.
 
 ### Overfitting and Underfitting
-![overfitting and underfitting](overfitting_and_underfitting.png)
+![overfitting and underfitting](imgs/overfitting_and_underfitting.png)
 
 ### Cross-validation
-![cross validation](cros_validation.png)
+![cross validation](imgs/cross_validation.png)
 
 # Regression
 - Linear Regression
@@ -109,21 +109,26 @@ calculate for all the weights
 W(new) = W(old) - η (dE/dW(old))
 ```
 
+### Nipun Sir Notes
+![NN Calculation 1 (nipun sir)](imgs/NN%20Calculation%201%20(nipun%20sir).jpg)
+![NN Calculation 1 (nipun sir)](imgs/NN%20Calculation%202%20(nipun%20sir).jpg)
+
+
 ### NN Parameter Count
-![nn parameter count](Notes/nn_parameter_count.png)
+![nn parameter count](imgs/nn_parameter_count.png)
 
 # Regularization
 - **Regularized Loss = Original Loss + Penalty**
 - L1 Regularization:
     - Lasso Regularization
     - λ (Lambda) (panelty term): weight decay
-- L1 Regularization:
+- L2 Regularization:
     - Ridge Regularization
     - α (Alpha) (panelty term): scaling factor
 
-![regularization](regularization.png)
-![L1 Regularization](l1_regularization.png)
-![L2 Regularization](l2_regularization.png)
+![regularization](imgs/regularization.png)
+![L1 Regularization](imgs/l1_regularization.png)
+![L2 Regularization](imgs/l2_regularization.png)
 
 | Regularization | Penalty Function | Effect |
 |---|---|---|

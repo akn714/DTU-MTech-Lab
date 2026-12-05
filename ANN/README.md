@@ -1,0 +1,12 @@
+### ANN End Sem
+- Bayes Classifier
+- Gaussian Classifier
+- Naive Bayes Classifier
+- Error Correction Learning, Memory Based Learning, Hebbian Learning, Competitive, Boltzmann Learning, Credit Assignment Problem, Memory, Adaption, Statistical Nature of the Learning Process. [Read From Here](Notes/Unit_2_Learning_Mechanisms_MTech_AI_Checked_Diagrams_Final.pdf)
+- Some Simple Models
+    - Decision Tree
+    - SVM
+    - XgBoost
+    - Linear Regression
+    - Logistic Regression
+    - KNN
