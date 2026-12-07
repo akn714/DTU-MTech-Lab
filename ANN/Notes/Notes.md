@@ -19,13 +19,15 @@ In Artificial Neural Networks (ANN), an affine layer (or affine transformation) 
     - False Positive Rate (FPR) / 1-Specificity: On the x-axis, showing how many negative cases the ANN wrongly labeled as positive
 
 ### AUC
-- AUC stands for Area Under the [ROC] Curve.
+- AUC stands for Area Under the ROC Curve.
 - It turns the ROC graph into a single numerical score from 0 to 1.
     - Score of 1.0: A perfect ANN model.
     - Score of 0.5: An ANN model that guesses randomly (diagonal line). 
     - Score below 0.5: Worse than random guessing.
-
+    
+How to build ROC curve: [YT Lecture](https://www.youtube.com/watch?v=A_ZKMsZ3f3o)
 ![ROC and AUC](imgs/roc_and_auc.png)
+![AUC_of_ROC_Curve](imgs/AUC_of_ROC_Curve.png)
 
 ### Confusion Matrix
 - '[prediction is correct or wrong] [what is predicted]'
