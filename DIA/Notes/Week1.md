@@ -48,12 +48,15 @@ Large pixels → small details disappear.
 Low spatial resolution → blockiness / loss of detail
 ```
 
+![Spatial Resolution](../images/spatial_resolution.png)
+
 ### Intensity Resolution
 - `L = 2^b`
 - b - 8 bits, L = 256
 ```
 More bits -> More intensity levels -> Smoother brightness changes
 ```
+![Intensity Resolution](../images/intensity_resolution.png)
 
 ### Quantisation
 - A real sensor can measure a continuous range of values.
@@ -91,6 +94,8 @@ Bit depth
 | | | | | | | | | | | |
 how finely this range is divided
 ```
+**Bit Depth**
+![bit depth](../images/bit_depth.png)
 
 ### Saturation / Clipping
 - If max value is 255 then everything above this brightness level is clipped
@@ -128,7 +133,7 @@ pixels.
 - Original Image (4000x4000) -> Downsampled image (1000x1000)
 - We are reducing the number of samples, that's downsampling.
 - A dangerous method is simply `img[::4, ::4]`, because this can cause aliasing.
-- Safe downsampling
+- Safe downsampling:
 ```
 High-resolution image -> Anti-alias filter -> Downsample -> Low-resolution image
 ```

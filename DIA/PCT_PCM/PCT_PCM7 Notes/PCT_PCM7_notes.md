@@ -1,4 +1,5 @@
 ## Morpholocial Operations
+Morphological operations are image-processing techniques that reshape and clean up objects in an image based on their geometry and structure.
 
 ### SE = Structuring Element.
 In simple terms, a structuring element is a small shape/pattern that acts like a tool or stencil for morphological operations such as erosion and dilation.
@@ -26,3 +27,15 @@ Opening = remove small foreground details
 
 Closing = fill small background gaps/holes
 ```
+
+## Revision
+| Topic | Remember this |
+|---|---|
+| Erosion | Shrinks objects |
+| Dilation | Expands objects |
+| Opening | Removes small white specks |
+| Closing | Fills small holes |
+| Structuring Element | Small shape used for morphology |
+| Connected Components | Identifies separate objects |
+| 4-connectivity | Four direct neighbours |
+| 8-connectivity | Includes diagonal neighbours |
