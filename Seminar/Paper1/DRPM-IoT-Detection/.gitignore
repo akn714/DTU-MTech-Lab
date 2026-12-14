@@ -1,0 +1,40 @@
+# ---------------------------------------------------------------------------
+# Data (large; re-download with scripts/download_dataset.py)
+# ---------------------------------------------------------------------------
+data/raw/*.csv
+data/processed/*.csv
+data/sample/*.csv
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/sample/.gitkeep
+
+# ---------------------------------------------------------------------------
+# Generated outputs
+# ---------------------------------------------------------------------------
+# outputs/graphs/*.png
+# outputs/metrics/*.json
+# outputs/metrics/*.md
+# outputs/metrics/*.npz
+# outputs/models/*.pt
+# outputs/logs/*.log
+# !outputs/**/.gitkeep
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Jupyter checkpoint files
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

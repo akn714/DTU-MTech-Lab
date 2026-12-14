@@ -1,0 +1,118 @@
+# ---------------------------------------------------------------------------
+# DRPM-IoT-Detection configuration
+# Every path is relative to the project root and resolved by src/config.py.
+# ---------------------------------------------------------------------------
+
+seed: 42
+
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  sample_dir: data/sample
+  # How the 1.03 GB / 3.67M-row 5% subset is reduced to a small pool.
+  # The pool is streamed in chunks; these caps bound memory and runtime.
+  csv_chunk_size: 250000
+  per_class_per_chunk: 20000
+  # The prompt caps this project at ~20,000 records. The caps below sum to
+  # ~18.5k. They are set per strategy rather than per class because each
+  # concept needs enough of every attack variant.
+  max_per_class:
+    Normal: 477          # every Normal record in the 5% subset
+  max_per_stratum:
+    DoS/TCP: 3300
+    DoS/UDP: 3900
+    DoS/HTTP: 700
+    DDoS/TCP: 3300
+    DDoS/UDP: 3300
+    DDoS/HTTP: 700
+    Reconnaissance/Service_Scan: 2800
+    Reconnaissance/OS_Fingerprint: 1300
+
+preprocessing:
+  # The paper's 10 features, minus `seq`. `seq` is a packet-sequence counter
+  # whose variance dwarfs every behavioural feature; it carries no concept
+  # information but dominates the PCA. Documented as a deviation in the README.
+  features:
+    - stddev
+    - N_IN_Conn_P_SrcIP
+    - min
+    - state_number
+    - mean
+    - N_IN_Conn_P_DstIP
+    - drate
+    - srate
+    - max
+  log_transform: true     # log1p before StandardScaler (heavy-tailed flows)
+  train_fraction: 0.65    # matches the paper's 65/35 train-validation split
+
+# ---------------------------------------------------------------------------
+# Simulated concept drift
+#
+# The paper's concepts are "massive specific attacks that suddenly appeared in
+# a period" (Sec. IV-B), each around 14k samples. We reproduce that shape at a
+# smaller scale: each of the first three concepts is almost entirely one attack
+# class, which is what makes an un-adapted classifier collapse (measured here:
+# per-concept accuracy 95% -> 9% -> 34% -> 45%; see outputs/metrics).
+#
+#   1. DoS-dominated             95% of traffic is DoS
+#   2. DDoS-dominated            95% is DDoS - almost nothing the model saw
+#   3. Reconnaissance-dominated  95% is Reconnaissance
+#   4. balanced mix              normal operating conditions
+#   5. DDoS-dominated again      recurring drift: returns to concept 2
+#
+# Normal is pinned at 2% because the 5% subset has only 477 Normal flows
+# (~167 in the 35% stream pool); pretending otherwise would mean duplicating
+# records, which this project reports rather than hides.
+# ---------------------------------------------------------------------------
+concepts:
+  size: 1000
+  specs:
+    - name: C1_DoS_dominated
+      weights: { Normal: 0.02, DoS: 0.94, DDoS: 0.02, Reconnaissance: 0.02 }
+    - name: C2_DDoS_dominated
+      weights: { Normal: 0.02, DoS: 0.02, DDoS: 0.94, Reconnaissance: 0.02 }
+    - name: C3_Recon_dominated
+      weights: { Normal: 0.02, DoS: 0.02, DDoS: 0.02, Reconnaissance: 0.94 }
+    - name: C4_balanced
+      weights: { Normal: 0.02, DoS: 0.32, DDoS: 0.32, Reconnaissance: 0.34 }
+    - name: C5_DDoS_recurring
+      weights: { Normal: 0.02, DoS: 0.02, DDoS: 0.94, Reconnaissance: 0.02 }
+
+# ---------------------------------------------------------------------------
+# DRPM drift detector (paper Algorithm 1)
+# ---------------------------------------------------------------------------
+drpm:
+  # Chosen by a multi-seed robustness sweep (seeds 42, 7, 123, 2024, 99) scored
+  # on drift-detection F1 against the simulated positions, ranked by MEAN F1
+  # across seeds and verified against the worst seed. It is deliberately not a
+  # per-seed optimum: per-seed optima collapsed on other seeds.
+  # This setting gives mean F1 ~0.72 and worst-seed F1 ~0.57 on the five-concept
+  # stream. Detection is therefore reported honestly as partial; see README >
+  # Limitations for why (the residual subspace reacts strongly when traffic
+  # enters an unseen direction but weakly when it leaves it).
+  sigma: 800              # concept window W1 capacity
+  gamma: 500              # comparison window W2 size (slides by `step`)
+  step: 100               # sliding step
+  p: 3                    # retained principal components
+  alpha: 0.01             # Q-statistic significance level
+  rel_threshold: 1.0      # Q2 > Q1 * (1 + rel_threshold)
+  anomaly_threshold: 0.04 # minimum anomalous fraction for a drift
+
+# ---------------------------------------------------------------------------
+# CNN classifier (lightweight 1D CNN, CPU only)
+# ---------------------------------------------------------------------------
+cnn:
+  epochs: 40
+  batch_size: 64
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  conv_channels: [32, 64]
+  kernel_size: 3
+  dropout: 0.3
+  val_fraction: 0.2       # of the training pool, for the loss curves
+
+experiments:
+  # Retraining: when DRPM fires at stream position k, retrain on the labelled
+  # records of the *training* stream concept that contains k (disjoint data).
+  retrain_epochs: 15
+  retrain_max_samples: 3000

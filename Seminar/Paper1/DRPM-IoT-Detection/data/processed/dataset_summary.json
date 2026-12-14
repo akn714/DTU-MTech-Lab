@@ -1,0 +1,38 @@
+{
+  "raw_csv": "D:\\coding\\github\\DTU-MTech-Lab\\Seminar\\Paper1\\DRPM-IoT-Detection\\data\\raw\\bot_iot_5percent.csv",
+  "raw_rows_total": 3668522,
+  "sample_pool_rows": 19777,
+  "train_pool_rows": 12855,
+  "stream_pool_rows": 6922,
+  "class_counts_pool": {
+    "Normal": 477,
+    "DoS": 7900,
+    "DDoS": 7300,
+    "Reconnaissance": 4100
+  },
+  "class_counts_train": {
+    "Normal": 310,
+    "DoS": 5135,
+    "DDoS": 4745,
+    "Reconnaissance": 2665
+  },
+  "class_counts_stream": {
+    "Normal": 167,
+    "DoS": 2765,
+    "DDoS": 2555,
+    "Reconnaissance": 1435
+  },
+  "features": [
+    "stddev",
+    "N_IN_Conn_P_SrcIP",
+    "min",
+    "state_number",
+    "mean",
+    "N_IN_Conn_P_DstIP",
+    "drate",
+    "srate",
+    "max"
+  ],
+  "log_transform": true,
+  "train_fraction": 0.65
+}

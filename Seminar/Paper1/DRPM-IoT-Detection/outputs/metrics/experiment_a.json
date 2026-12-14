@@ -1,0 +1,101 @@
+{
+  "accuracy": 0.5474,
+  "f1_macro": 0.5485675723980608,
+  "f1_weighted": 0.49302272927802987,
+  "per_class": {
+    "Normal": {
+      "precision": 0.43452380952380953,
+      "recall": 0.73,
+      "f1": 0.5447761194029851,
+      "support": 100
+    },
+    "DoS": {
+      "precision": 0.38380281690140844,
+      "recall": 0.9901589704769115,
+      "f1": 0.5531824910128992,
+      "support": 1321
+    },
+    "DDoS": {
+      "precision": 0.9614147909967846,
+      "recall": 0.1335417597141581,
+      "f1": 0.23450980392156862,
+      "support": 2239
+    },
+    "Reconnaissance": {
+      "precision": 0.949685534591195,
+      "recall": 0.7888059701492537,
+      "f1": 0.86180187525479,
+      "support": 1340
+    }
+  },
+  "confusion_matrix": [
+    [
+      73,
+      27,
+      0,
+      0
+    ],
+    [
+      2,
+      1308,
+      11,
+      0
+    ],
+    [
+      0,
+      1884,
+      299,
+      56
+    ],
+    [
+      93,
+      189,
+      1,
+      1057
+    ]
+  ],
+  "class_names": [
+    "Normal",
+    "DoS",
+    "DDoS",
+    "Reconnaissance"
+  ],
+  "n_samples": 5000,
+  "per_concept": [
+    {
+      "concept": "C1_DoS_dominated",
+      "start": 0,
+      "end": 1000,
+      "n": 1000,
+      "accuracy": 0.97
+    },
+    {
+      "concept": "C2_DDoS_dominated",
+      "start": 1000,
+      "end": 2000,
+      "n": 1000,
+      "accuracy": 0.175
+    },
+    {
+      "concept": "C3_Recon_dominated",
+      "start": 2000,
+      "end": 3000,
+      "n": 1000,
+      "accuracy": 0.772
+    },
+    {
+      "concept": "C4_balanced",
+      "start": 3000,
+      "end": 4000,
+      "n": 1000,
+      "accuracy": 0.641
+    },
+    {
+      "concept": "C5_DDoS_recurring",
+      "start": 4000,
+      "end": 5000,
+      "n": 1000,
+      "accuracy": 0.179
+    }
+  ]
+}

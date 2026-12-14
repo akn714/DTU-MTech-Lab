@@ -1,0 +1,64 @@
+{
+  "features": [
+    "stddev",
+    "N_IN_Conn_P_SrcIP",
+    "min",
+    "state_number",
+    "mean",
+    "N_IN_Conn_P_DstIP",
+    "drate",
+    "srate",
+    "max"
+  ],
+  "log_transform": true,
+  "scaler_mean": [
+    0.3784583341375935,
+    4.221471479820579,
+    0.3190384964304119,
+    1.228765950751345,
+    0.6953024942801974,
+    4.394140924883203,
+    0.11155982055390232,
+    0.3659635724226977,
+    0.8436313807235973
+  ],
+  "scaler_scale": [
+    0.4423399399367619,
+    0.6088843325873313,
+    0.569660551273604,
+    0.4298476763975981,
+    0.6800753025769958,
+    0.5937867375328288,
+    0.618321366085021,
+    0.7571865984324478,
+    0.7841949646324121
+  ],
+  "class_order": [
+    "Normal",
+    "DoS",
+    "DDoS",
+    "Reconnaissance"
+  ],
+  "class_to_index": {
+    "Normal": 0,
+    "DoS": 1,
+    "DDoS": 2,
+    "Reconnaissance": 3
+  },
+  "features_available_in_botiot": [
+    "seq",
+    "stddev",
+    "N_IN_Conn_P_SrcIP",
+    "min",
+    "state_number",
+    "mean",
+    "N_IN_Conn_P_DstIP",
+    "drate",
+    "srate",
+    "max"
+  ],
+  "excluded_features": [
+    "seq"
+  ],
+  "seed": 42
+}
