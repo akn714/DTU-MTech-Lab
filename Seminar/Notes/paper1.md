@@ -1,5 +1,7 @@
 ## Paper 1
 
+In **concept drift**, *concept* means the underlying relationship between input data (features) and output (target) that an ML model learns.
+
 Its proposed solution is called **Dynamic Residual Projection Method (DRPM)**. The authors combine concept drift detection with CNN and LSTM classifiers to improve botnet attack detection in IoT networks.
 
 ![drpm-paper1](imgs/drpm_paper1.png)
@@ -43,6 +45,7 @@ Suppose network traffic contains 10 features. PCA can identify the principal com
 
 ![PCA](imgs/PCA.png)
 
+#### Residual Projection
 Residual projection examines the remaining information that is not represented by those selected principal components.
 
 In simple terms:
@@ -75,4 +78,44 @@ For their experiments, the authors construct a smaller dataset:
 
 ![bot-iot-dataset](imgs/bot_iot_dataset.png)
 
+### CNN
+- 3 layers
+```py
+self.features = nn.Sequential(
+    nn.Conv1d(1, c1, kernel_size, padding=pad),
+    nn.BatchNorm1d(c1),
+    nn.ReLU(),
+    nn.Conv1d(c1, c2, kernel_size, padding=pad),
+    nn.BatchNorm1d(c2),
+    nn.ReLU(),
+    nn.MaxPool1d(2),
+    nn.Dropout(dropout),
+)
 
+```
+
+### Basics
+- **Variance:** Measures how spread out numbers are from their average.
+- **Standard Deviation:** Measures how far numbers typically are from their average.
+- **Covariance:** Measures whether two variables move together or in opposite directions.
+
+### What exactly is \(D(k)\)?
+
+$D(k)$ is a collection of anomalous quantities, not residual projections themselves.
+- First, calculate residual projection:
+  $[ P=W(I-UU^T) ]$
+- Then calculate the norm of each sample's residual:
+  $[ C(j,k)=|P(j,:)| ]$
+- Store these anomalous quantities in $D(k)$.
+
+### Values choosen in the paper
+| Parameter | Value |
+|---|---:|
+| Significance level $\alpha$ | 0.001 |
+| Confidence level | 0.999 (99.9%) |
+| Dynamic window $\sigma$ | 3000 |
+| Fixed window $\gamma$ | 1000 |
+| Sliding step | 250 |
+| Principal components $p$ | 6 |
+| Training data | 65% |
+| Validation data | 35% |
